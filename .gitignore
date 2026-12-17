@@ -1,0 +1,18 @@
+# Maven build output
+target/
+
+# Runtime SQLite database, receipts, exports, and logs
+data/*.db
+data/*.db-journal
+data/*.db-wal
+receipts/*.txt
+exports/*.csv
+logs/*.log
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
